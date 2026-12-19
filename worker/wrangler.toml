@@ -1,0 +1,11 @@
+name = "hotline-umkm"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Optional but recommended: KV so orders/sessions survive restarts.
+# Free tier is enough. Create once, then uncomment and paste the id:
+#   npx wrangler kv namespace create ORDERS
+# [[kv_namespaces]]
+# binding = "ORDERS"
+# id = "PASTE_KV_ID_HERE"
