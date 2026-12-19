@@ -1,0 +1,8 @@
+{
+  "name": "hotline-umkm",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Indonesian voice hotline for small shops (UMKM) — Twilio Voice AI hackathon",
+  "scripts": { "start": "node server.js", "test": "node test/simulate.js" },
+  "engines": { "node": ">=18" }
+}
